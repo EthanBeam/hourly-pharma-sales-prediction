@@ -4,6 +4,8 @@ How well can hourly sales of a pharmacy's best-selling product category be predi
 
 Semester project for Introduction to Data Science.
 
+**See the full analysis:** [pharma_sales_prediction.ipynb](pharma_sales_prediction.ipynb)
+
 ## Key finding
 
 Time alone explained essentially none of the variation in hourly sales: every model that used only hours since the start performed no better than predicting the average (R² ≤ 0). The only model that did better used other products' same-hour sales (R² ≈ 0.14), which points to hour-of-day and day-of-week features as the logical next step.
