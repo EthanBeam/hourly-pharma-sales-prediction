@@ -4,7 +4,7 @@ How well can hourly sales of a pharmacy's best-selling product category be predi
 
 Semester project for Introduction to Data Science.
 
-**See the full analysis:** [pharma_sales_prediction.ipynb](pharma_sales_prediction.ipynb)
+**See the full analysis:** [hourly_pharma_sales_prediction.ipynb](hourly_pharma_sales_prediction.ipynb)
 
 ## Key finding
 
