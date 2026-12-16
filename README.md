@@ -6,6 +6,17 @@ Semester project for Introduction to Data Science.
 
 **See the full analysis:** [hourly_pharma_sales_prediction.ipynb](hourly_pharma_sales_prediction.ipynb)
 
+## Contents
+
+- [Key finding](#key-finding)
+- [Approach](#approach)
+- [Results](#results)
+- [Data](#data)
+- [How to run](#how-to-run)
+- [Repository contents](#repository-contents)
+- [Limitations and next steps](#limitations-and-next-steps)
+- [Acknowledgements](#acknowledgements)
+
 ## Key finding
 
 Time alone explained essentially none of the variation in hourly sales: every model that used only hours since the start performed no better than predicting the average (R² ≤ 0). The only model that did better used other products' same-hour sales (R² ≈ 0.14), which points to hour-of-day and day-of-week features as the logical next step.
